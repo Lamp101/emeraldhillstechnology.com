@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emerald Hills Technology</title>
+  <meta name="description" content="Emerald Hills Technology builds focused software tools for creators and developers." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="logo">
+        <svg class="logo-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M16 3L29 10.5V21.5L16 29L3 21.5V10.5L16 3Z" stroke="#10b981" stroke-width="2" fill="none"/>
+          <path d="M16 8L24 12.5V19.5L16 24L8 19.5V12.5L16 8Z" fill="#10b981" fill-opacity="0.15"/>
+          <circle cx="16" cy="16" r="3" fill="#10b981"/>
+        </svg>
+        <span class="logo-text">Emerald Hills Technology</span>
+      </div>
+      <nav class="site-nav">
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="mailto:steve@emeraldhillstechnology.com">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="container">
+        <p class="hero-eyebrow">Independent software</p>
+        <h1 class="hero-headline">Focused tools for<br>creators and developers.</h1>
+        <p class="hero-sub">We build small, sharp products that solve real problems — no bloat, no noise.</p>
+        <a href="#products" class="btn-primary">See our products</a>
+      </div>
+    </section>
+
+    <section class="products" id="products">
+      <div class="container">
+        <h2 class="section-title">Products</h2>
+
+        <div class="product-grid">
+
+          <article class="product-card">
+            <div class="product-card-header">
+              <div class="product-logo">
+                <img src="assets/cw-logo.png" alt="Channel Workbench logo" width="48" height="48" onerror="this.style.display='none'" />
+              </div>
+              <div class="product-meta">
+                <span class="product-badge">Live</span>
+              </div>
+            </div>
+            <h3 class="product-name">Channel Workbench</h3>
+            <p class="product-tagline">Tools to audit, maintain, and monetize your creator back catalog.</p>
+            <p class="product-description">
+              YouTube creators publish hundreds of videos over the years. Links break, affiliate programs change, sponsor deals end. Channel Workbench scans your entire back catalog, finds the issues that are costing you money, and tells you exactly what to fix.
+            </p>
+            <ul class="product-features">
+              <li>Broken link detection across every video description</li>
+              <li>Affiliate and revenue leak identification</li>
+              <li>Priority scoring by video view count</li>
+              <li>Amazon product availability checking</li>
+              <li>Weekly digest and PDF reports</li>
+            </ul>
+            <div class="product-actions">
+              <a href="https://channelworkbench.com" class="btn-primary" target="_blank" rel="noopener">Visit Channel Workbench</a>
+            </div>
+          </article>
+
+          <article class="product-card product-card--coming-soon">
+            <div class="product-card-header">
+              <div class="product-logo product-logo--placeholder">
+                <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="40" height="40" rx="10" fill="#1e2530"/>
+                  <path d="M20 12v8M20 28v.01" stroke="#4b5563" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div class="product-meta">
+                <span class="product-badge product-badge--soon">Coming soon</span>
+              </div>
+            </div>
+            <h3 class="product-name">More coming</h3>
+            <p class="product-tagline">New tools in development.</p>
+            <p class="product-description">
+              We're always building. If you have a problem you'd like us to solve, reach out.
+            </p>
+            <div class="product-actions">
+              <a href="mailto:steve@emeraldhillstechnology.com" class="btn-secondary">Get in touch</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about-inner">
+          <h2 class="section-title">About</h2>
+          <p>
+            Emerald Hills Technology is an independent software studio focused on building tools that are actually useful. We're not chasing trends — we pick specific problems, build the best solution we can, and keep improving it based on real user feedback.
+          </p>
+          <p>
+            Every product we ship is something we'd use ourselves.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-brand">Emerald Hills Technology</span>
+        <span class="footer-copy">&copy; <span id="year"></span> All rights reserved.</span>
+        <a href="mailto:steve@emeraldhillstechnology.com" class="footer-contact">steve@emeraldhillstechnology.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
