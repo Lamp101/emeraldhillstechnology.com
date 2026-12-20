@@ -232,6 +232,12 @@ img { display: block; max-width: 100%; }
   border: 1px solid rgba(16,185,129,0.25);
 }
 
+.product-badge--early {
+  background: rgba(232,162,61,0.12);
+  color: #f2b35d;
+  border-color: rgba(232,162,61,0.3);
+}
+
 .product-badge--soon {
   background: rgba(107,114,128,0.15);
   color: var(--color-text-dim);
